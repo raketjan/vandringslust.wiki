@@ -1,0 +1,1 @@
+Välkommen till min friluftswiki
